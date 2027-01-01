@@ -76,7 +76,7 @@ https://forum.iobroker.net/topic/47932/test-intext-app-v0-0-x
 
 ### **WORK IN PROGRESS**
 
-- (tglynx) Test local pool status decoding and timeout replies offline.
+- (tglynx) Test local status decoding and timeout replies, including a simulated pool in CI on Node.js 22, 24 and 26.
 
 ### 0.1.7 (2024-08-13)
 

@@ -62,6 +62,8 @@ class Intex extends utils.Adapter {
       ...options,
       name: "intex",
     });
+    /** @type {import("axios").AxiosInstance} */
+    this.requestClient;
     this.on("ready", this.onReady.bind(this));
     this.on("stateChange", this.onStateChange.bind(this));
     this.on("unload", this.onUnload.bind(this));
@@ -106,7 +108,6 @@ class Intex extends utils.Adapter {
       this.log.info("Set interval to minimum 0.5");
       this.config.interval = 0.5;
     }
-    // @ts-ignore
     this.requestClient = axios.create();
     this.updateInterval = null;
     this.reLoginTimeout = null;
